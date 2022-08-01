@@ -1,6 +1,8 @@
 ## How to make a falling sand quad
 Create a square sprite, give it a "UniversalRenderPipeline/Lit" material, add the "Particle_Logic" script, then add values to the variables. Done!
 
+***
+
 
 ## How to place a simulated particle
 In script call the "CreateNewParticle(byte type, int atIndex)" function. This is an example of how to create a sand particle at a Vector2Int particle pos:
