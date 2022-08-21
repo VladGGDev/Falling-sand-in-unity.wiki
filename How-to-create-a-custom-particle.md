@@ -1,1 +1,0 @@
-In the project window, go to Create > Scriptable Objects > Particle.
